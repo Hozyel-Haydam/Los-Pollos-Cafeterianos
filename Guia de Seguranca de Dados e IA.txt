@@ -1,0 +1,43 @@
+LOS POLLOS CAFETERIANOS
+Guia de Segurança de Dados e IA
+
+"O sabor é aceitável. A eficiência é obrigatória."
+
+1. PRINCÍPIOS DE SEGURANÇA DE DADOS
+Todos os dados de clientes são tratados com confidencialidade máxima.
+Informações de pagamento nunca são armazenadas localmente nos terminais.
+Mike Ehrmantraut audita os registros de acesso semanalmente.
+
+2. USO DE INTELIGÊNCIA ARTIFICIAL
+A empresa utiliza um assistente de IA interno para responder dúvidas operacionais.
+O assistente tem acesso apenas a documentos internos autorizados.
+Walter White insiste que o sistema seja "99,1% preciso", mesmo sem necessidade.
+
+3. DADOS DE CLIENTES
+Cadastros de fidelidade armazenam apenas nome e preferências de pedido.
+Nenhuma informação é compartilhada com terceiros sob nenhuma circunstância.
+Jimmy McGill está proibido de usar dados de clientes em campanhas de marketing.
+
+4. ACESSO RESTRITO
+Apenas Gus Fring e Mike Ehrmantraut têm acesso total ao sistema de dados.
+Cada setor possui permissões limitadas à sua função específica.
+Tentativas de acesso fora do escopo são registradas automaticamente.
+
+5. INCIDENTES DE SEGURANÇA
+Qualquer suspeita de vazamento deve ser reportada imediatamente à liderança.
+Lalo Salamanca não possui autorização para acessar dados administrativos.
+Incidentes são tratados com discrição absoluta, sem exposição pública.
+
+6. BOAS PRÁTICAS COM IA
+O assistente de IA deve ser usado apenas para consultas internas legítimas.
+Não é permitido solicitar ao sistema informações fora do escopo da empresa.
+Jesse Pinkman foi orientado a "parar de perguntar coisas aleatórias pro robô".
+
+7. ARMAZENAMENTO E BACKUP
+Backups dos dados operacionais ocorrem diariamente em ambiente seguro.
+Dados sensíveis são criptografados antes de qualquer armazenamento.
+Apenas pessoal autorizado pode restaurar backups em caso de falha.
+
+8. RESPONSABILIDADE COMPARTILHADA
+Segurança de dados é responsabilidade de todos os colaboradores.
+"Discrição não é sobre esconder. É sobre proteger." — Mike Ehrmantraut
